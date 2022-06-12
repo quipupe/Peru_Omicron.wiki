@@ -1,3 +1,4 @@
+```
 output$variant[output$variant== "C.37.1"]<-"Lambda"
 output$variant[output$variant== "P.1"]<-"Gamma"
 output$variant[output$variant== "P.1.1"]<-"Gamma"
@@ -168,3 +169,4 @@ output$variant[output$variant== "P115"]<-"Gamma"
 #output$variant[output$variant== "P112"]<-"Gamma"
 output$variant[output$variant== "AP1"]<-"Other"
 output$variant[output$variant== "None"]<-"Other"
+```
