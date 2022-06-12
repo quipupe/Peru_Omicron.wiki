@@ -265,3 +265,17 @@ table(output$variant)
 write.table(output, file = 'metadata.Jun11.tsv', quote = F, row.names = F, sep = "\t")
 ```
 
+```
+table(output$pangolin_lineage)
+
+    AY.100   AY.122.4    AY.39.2       BA.1     BA.1.1   BA.1.1.1  BA.1.1.14  BA.1.1.18 
+         2          1          5        784       1471         95          3          3 
+  BA.1.1.4    BA.1.13    BA.1.14  BA.1.14.1    BA.1.15    BA.1.16    BA.1.17  BA.1.17.2 
+         1          1         13         16        182          1         96         58 
+   BA.1.18    BA.1.19    BA.1.20    BA.1.22       BA.2     BA.2.1    BA.2.10    BA.2.12 
+        73          5          2         45        422          8          3         22 
+ BA.2.12.1    BA.2.13    BA.2.18    BA.2.20    BA.2.23    BA.2.26    BA.2.28     BA.2.3 
+       127          2          2          1          2          1          1         33 
+    BA.2.5     BA.2.8     BA.2.9       BA.4       BA.5       C.37 Unassigned         XE 
+         1          3         62          6          1          1          2          1
+```
