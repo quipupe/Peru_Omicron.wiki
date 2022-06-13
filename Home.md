@@ -6,7 +6,19 @@ Las 3558 secuencias fueron descargadas el 11 junio 2022. Las muestras fueron col
 
 ![imagen](https://user-images.githubusercontent.com/65085733/173208002-17cdbd1c-cf62-468d-bfa7-375f44fb3343.png)
 
-ll
+
+Instalar Nextstrain
+https://docs.nextstrain.org/projects/ncov/en/latest/tutorial/setup.html
+
+```
+mamba install -c conda-forge -c bioconda \
+  epiweeks nextclade nextalign pangolin pangolearn
+```
+
+Descargar el workflow (pipeline)
+```
+git clone https://github.com/nextstrain/ncov.git
+```
 
 Código
 ```
