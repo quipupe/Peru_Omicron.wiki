@@ -7,6 +7,15 @@ Las 3558 secuencias fueron descargadas el 11 junio 2022. Las muestras fueron col
 ![imagen](https://user-images.githubusercontent.com/65085733/173208002-17cdbd1c-cf62-468d-bfa7-375f44fb3343.png)
 
 
+Descomprimir el archivo `gisaid_auspice_input_hcov-19_2022_06_30_12.tar` (o el nombre que tenga). El archivo es generado desde GISAID con la opción `Input for the Augur pipeline`.
+
+Cambiar el nombre de los archivos de metadata y secuencias
+
+```
+mv 1656592239696.metadata.tsv metadata.tsv 
+mv 1656592239696.sequences.fasta sequences.fasta
+```
+
 Instalar Nextstrain
 https://docs.nextstrain.org/projects/ncov/en/latest/tutorial/setup.html
 
@@ -20,7 +29,8 @@ Descargar el workflow (pipeline)
 git clone https://github.com/nextstrain/ncov.git
 ```
 
-Código
+Código para RStudio
+
 ```
 #Asignar directorio
 setwd('../Desktop/coronavirus/2022/omicron/')
