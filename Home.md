@@ -9,12 +9,13 @@ Las 3558 secuencias fueron descargadas el 11 junio 2022. Las muestras fueron col
 
 Descomprimir el archivo `gisaid_auspice_input_hcov-19_2022_06_30_12.tar` (o el nombre que tenga). El archivo es generado desde GISAID con la opción `Input for the Augur pipeline`.
 
-Cambiar el nombre de los archivos de metadata y secuencias. Comprimir el archivo de secuencias.
+Cambiar el nombre de los archivos de metadata y secuencias. Comprimir el archivo de secuencias. Cambiar de nombre al archivo de secuencias
 
 ```
 mv 1656592239696.metadata.tsv metadata.tsv 
 mv 1656592239696.sequences.fasta sequences.fasta
 xz sequences.fasta
+mv sequences.fasta.xz sequences.Jun30.fasta.xz
 ```
 
 Instalar Nextstrain
@@ -100,3 +101,7 @@ table(output$pangolin_lineage)
     BA.2.5     BA.2.8     BA.2.9       BA.4       BA.5       C.37 Unassigned         XE 
          1          3         62          6          1          1          2          1
 ```
+
+En el servidor Manati, los archivos se cargan en el siguiente directorio `/home/promero/coronavirus/2022/ncov/data`.
+
+
