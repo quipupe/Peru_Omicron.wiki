@@ -9,11 +9,12 @@ Las 3558 secuencias fueron descargadas el 11 junio 2022. Las muestras fueron col
 
 Descomprimir el archivo `gisaid_auspice_input_hcov-19_2022_06_30_12.tar` (o el nombre que tenga). El archivo es generado desde GISAID con la opción `Input for the Augur pipeline`.
 
-Cambiar el nombre de los archivos de metadata y secuencias
+Cambiar el nombre de los archivos de metadata y secuencias. Comprimir el archivo de secuencias.
 
 ```
 mv 1656592239696.metadata.tsv metadata.tsv 
 mv 1656592239696.sequences.fasta sequences.fasta
+xz sequences.fasta
 ```
 
 Instalar Nextstrain
